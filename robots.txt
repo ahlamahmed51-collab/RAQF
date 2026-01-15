@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://guileless-squirrel-ec2cf4.netlify.app/sitemap.xml
